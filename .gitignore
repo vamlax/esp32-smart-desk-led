@@ -1,0 +1,8 @@
+# Local credentials
+**/secrets.h
+
+# Arduino / editor artifacts
+*.bin
+*.elf
+*.map
+.vscode/
